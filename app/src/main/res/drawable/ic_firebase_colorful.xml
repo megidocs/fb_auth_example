@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M60,60m-58,0a58,58 0,1 1,116 0a58,58 0,1 1,-116 0"/>
+    
+    <!-- Firebase Flame - Main Body (Orange) -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M45,35 L50,50 L55,35 L60,25 L65,35 L70,50 L75,35 L60,75 Z"/>
+    
+    <!-- Firebase Flame - Left Side (Dark Orange) -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M45,35 L50,50 L60,75 L55,60 Z"/>
+    
+    <!-- Firebase Flame - Right Side (Light Orange) -->
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M75,35 L70,50 L60,75 L65,60 Z"/>
+    
+    <!-- Firebase Flame - Top Spark (Yellow) -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M60,25 L63,30 L60,35 L57,30 Z"/>
+    
+    <!-- Firebase Flame - Bottom Base (Red) -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M50,70 L60,85 L70,70 L60,75 Z"/>
+    
+    <!-- Sparkle Effect 1 -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M40,45 L42,47 L40,49 L38,47 Z"/>
+    
+    <!-- Sparkle Effect 2 -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M80,45 L82,47 L80,49 L78,47 Z"/>
+    
+    <!-- Sparkle Effect 3 -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M60,20 L61,22 L60,24 L59,22 Z"/>
+    
+</vector>

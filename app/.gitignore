@@ -1,0 +1,112 @@
+/build
+# ===================================
+# 🔥 Firebase Configuration Files
+# ===================================
+# הקובץ החשוב ביותר שלא להעלות!
+google-services.json
+GoogleService-Info.plist
+
+# קבצי Firebase נוספים (למקרה שנוצרו)
+firebase.json
+.firebaserc
+firebase-debug.log
+firestore.rules
+storage.rules
+firestore.indexes.json
+
+# ===================================
+# 📱 Android Studio
+# ===================================
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ===================================
+# 🔐 API Keys and Secrets
+# ===================================
+# מניעת העלאה של מפתחות API
+**/apikey.properties
+**/secrets.properties
+**/local.properties
+
+# ===================================
+# 🛠️ Build Files
+# ===================================
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# ===================================
+# 📦 Dependencies
+# ===================================
+.gradle/
+build/
+captures/
+*.log
+
+# ===================================
+# 💻 OS Generated Files
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===================================
+# 🎨 Android Studio Generated
+# ===================================
+*.iml
+.idea/
+.gradle/
+local.properties
+proguard/
+lint/
+
+# ===================================
+# 📝 Log Files
+# ===================================
+*.log
+
+# ===================================
+# 🧪 Test Results
+# ===================================
+/androidTest/
+/test/
+*.test
+
+# ===================================
+# ⚙️ Gradle Wrapper (Keep This!)
+# ===================================
+# אל תוסיף את gradle wrapper ל-gitignore
+# התלמידים צריכים אותו!
+# !gradle/wrapper/gradle-wrapper.jar
+# !gradle/wrapper/gradle-wrapper.properties
+
+# ===================================
+# הערות למורה:
+# ===================================
+# 1. google-services.json הוא הקובץ המרכזי שלא להעלות
+# 2. תלמידים יורידו אותו מ-Firebase Console
+# 3. כל תלמיד יצטרך ליצור פרויקט Firebase משלו
+# 4. קובץ זה מגן על מפתחות API ופרטים רגישים
